@@ -17,7 +17,7 @@ Python 好處是語法容易且很好上手，是越來越熱門的語言，許�
 python3 -m venv venv
 
 #啓用虛擬環境
-source Django_venv/bin/activate
+source venv/bin/activate
 
 #安裝必要套件
 pip install -r requirements.txt
